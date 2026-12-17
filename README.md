@@ -4,7 +4,7 @@
 
 AXIOM is a planned cloud-first video intelligence and retrieval-augmented generation (RAG) project. Its goal is to turn authorized video content into searchable, timestamp-aware knowledge and return answers with traceable evidence.
 
-> Status: Phase 0 — requirements and architecture baseline. The working MVP is not implemented or deployed in this repository yet.
+> Status: Phase 1 — application foundation. The working MVP is not implemented or deployed yet.
 
 ## Core experience
 
@@ -52,7 +52,7 @@ The initial MVP uses cloud APIs only, no model downloads or GPU. The target is *
 | Phase | Objective | State |
 |---|---|---|
 | 0 | Scope, technical decisions, risk register and MVP gate | Complete — planning baseline |
-| 1 | Monorepo skeleton, backend, frontend, CI and env schema | Next |
+| 1 | Monorepo skeleton, backend, frontend, CI and env schema | Complete |
 | 2 | Live ingestion and evidence validation | Planned |
 | 3 | Cloud RAG pipeline + minimal UI | Planned |
 | 4 | End-to-end MVP acceptance test | Planned |
